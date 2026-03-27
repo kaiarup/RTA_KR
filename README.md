@@ -1,1 +1,1 @@
-# RTA_KR
+# Analiza danych w czasie rzeczywistym
